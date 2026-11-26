@@ -17,7 +17,7 @@ CONFIG = {
     # ============================================================
     # "polygon" | "norgate" | "yahoo" | "csv"
     # polygon_api_secret_name: name of the env-var / .env key that holds the key.
-    "data_provider": "polygon",
+    "data_provider": "yahoo",
     "polygon_api_secret_name": "POLYGON_API_KEY",
     # Retries (exponential backoff, honours Retry-After) on HTTP 429/5xx per request. 0 = off.
     "polygon_max_retries": 5,
